@@ -1,0 +1,28 @@
+{
+  "name": "smart-campus-auth-api",
+  "version": "1.0.0",
+  "description": "Smart Campus Authentication API with role-based login (student/staff/admin)",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "seed": "node src/scripts/seed.js"
+  },
+  "keywords": [
+    "express",
+    "auth",
+    "mongodb",
+    "jwt"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.3",
+    "socket.io": "^4.8.1"
+  }
+}
